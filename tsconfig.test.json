@@ -1,0 +1,16 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "allowImportingTsExtensions": false,
+    "outDir": ".test-build",
+    "rootDir": "src"
+  },
+  "include": [
+    "src/domain/inventory.ts",
+    "src/domain/recipes.ts",
+    "src/domain/reminders.ts",
+    "src/services/openFoodFacts.ts",
+    "src/services/barcodeCamera.ts"
+  ]
+}

@@ -1,0 +1,70 @@
+import { datePlus, type Food, type Shop } from "./inventory";
+
+export const demoFoods: Food[] = [
+  {
+    id: "milk",
+    name: "Milk",
+    quantity: 1,
+    unit: "litre",
+    expiry: datePlus(1),
+    location: "Fridge",
+    opened: false,
+    category: "Dairy",
+  },
+  {
+    id: "chicken",
+    name: "Chicken breast",
+    quantity: 2,
+    unit: "pieces",
+    expiry: datePlus(2),
+    location: "Fridge",
+    opened: false,
+    category: "Meat & fish",
+  },
+  {
+    id: "peppers",
+    name: "Peppers",
+    quantity: 3,
+    unit: "pieces",
+    expiry: datePlus(3),
+    location: "Fridge",
+    opened: false,
+    category: "Vegetables",
+  },
+  {
+    id: "bread",
+    name: "Bread",
+    quantity: 6,
+    unit: "slices",
+    expiry: datePlus(-1),
+    location: "Cupboard",
+    opened: false,
+    category: "Dry foods",
+  },
+  {
+    id: "chilli",
+    name: "Homemade chilli",
+    quantity: 2,
+    unit: "portions",
+    expiry: datePlus(5),
+    location: "Fridge",
+    opened: false,
+    category: "Prepared meal",
+  },
+  {
+    id: "pasta",
+    name: "Pasta",
+    quantity: 500,
+    unit: "g",
+    expiry: datePlus(90),
+    location: "Cupboard",
+    opened: false,
+    category: "Dry foods",
+  },
+];
+
+export const demoShopping: Shop[] = [
+  { id: "eggs", name: "Eggs", done: false },
+  { id: "rice", name: "Rice", done: false },
+  { id: "coffee", name: "Coffee", done: true },
+];
